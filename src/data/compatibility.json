@@ -1,0 +1,15 @@
+[
+  {
+    "game": "Inotia 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "1.4.0",
+    "platform": "Not specified",
+    "status": "menu",
+    "note": {
+      "zh": "发行说明确认标题画面及主菜单可用；后续流程未说明。",
+      "en": "Release notes confirm the title screen and main menu work; later gameplay is not specified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v1.4.0",
+    "sourceLabel": "PomeHLE v1.4.0 release notes"
+  }
+]
