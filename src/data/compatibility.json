@@ -10,6 +10,2033 @@
       "en": "Release notes confirm the title screen and main menu work; later gameplay is not specified."
     },
     "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v1.4.0",
-    "sourceLabel": "PomeHLE v1.4.0 release notes"
+    "sourceLabel": "PomeHLE v1.4.0 release notes",
+    "scope": "pome",
+    "engine": "PomeHLE"
+  },
+  {
+    "game": "Command & Conquer: Red Alert",
+    "gameVersion": "1.7.0",
+    "emulatorVersion": "v1.3.2-6-ga2f6eda3",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "menu",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机确认主菜单；战役和实际操作未验证。",
+      "en": "Main menu confirmed on device; campaign and gameplay not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Driver",
+    "gameVersion": "1.1.1",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入比赛并驾驶；存档及长期稳定性待验证。",
+      "en": "Race and driving tested; saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Real Racing 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入比赛；音乐、存档及长期稳定性待验证。",
+      "en": "Race tested; music, saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Dungeon Hunter 2",
+    "gameVersion": "1.0.0 (repack)",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入游玩界面；存档及长期稳定性待验证。",
+      "en": "Gameplay reached; saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "N.O.V.A. 3",
+    "gameVersion": "1.0.5",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机确认移动和射击；存档及长期稳定性待验证。",
+      "en": "Movement and shooting tested; saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Modern Combat 4",
+    "gameVersion": "1.2.1",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入第一关并战斗；存档及长期稳定性待验证。",
+      "en": "First mission and combat tested; saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Inotia 3 / 艾诺迪亚 3",
+    "gameVersion": "1.4.6",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机确认战斗、移动和读取存档；其他玩法及长期稳定性待验证。",
+      "en": "Combat, movement and loading saves tested; other gameplay and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Sacred Odyssey",
+    "gameVersion": "1.0.0",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入游玩界面；存档及长期稳定性待验证。",
+      "en": "Gameplay reached; saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "9mm",
+    "gameVersion": "1.0.3",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入游玩界面；存档及长期稳定性待验证。",
+      "en": "Gameplay reached; saves and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Real Racing 3",
+    "gameVersion": "4.0.5",
+    "emulatorVersion": "v1.3.2-7-gb7e0f056 + fixes",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "实机进入引导并开赛；长时间稳定性待验证。",
+      "en": "Tutorial and racing tested; long-term stability remains unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Warlords",
+    "gameVersion": "2.11",
+    "emulatorVersion": "unknown",
+    "platform": "macOS",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
+      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Death Rally",
+    "gameVersion": "4.0.2",
+    "emulatorVersion": "unknown",
+    "platform": "macOS",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
+      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Texas Hold’em",
+    "gameVersion": "1.1",
+    "emulatorVersion": "unknown",
+    "platform": "macOS",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
+      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Fieldrunners",
+    "gameVersion": "1.8.180368",
+    "emulatorVersion": "unknown",
+    "platform": "macOS",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
+      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Fieldrunners 2",
+    "gameVersion": "1.9.180445",
+    "emulatorVersion": "unknown",
+    "platform": "macOS",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
+      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "百鬼大战绘卷 / Hyakki Taisen Emaki",
+    "gameVersion": "1.5.10",
+    "emulatorVersion": "unknown",
+    "platform": "macOS",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
+      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Monster Hunter Portable 2nd G",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
+      "en": "The project README mentions targeted fixes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Grand Theft Auto: Vice City",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
+      "en": "The project README mentions targeted fixes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Inotia 1",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
+      "en": "The project README mentions targeted fixes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Resident Evil Mercenaries VS.",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
+      "en": "The project README mentions targeted fixes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Dead Rising Mobile",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
+      "en": "The project README mentions targeted fixes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Command & Conquer: Red Alert",
+    "gameVersion": "1.7.0",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "AC2",
+    "gameVersion": "1.0.1",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "BUG PANIC",
+    "gameVersion": "1.0.10",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Resident Evil Mercenaries VS.",
+    "gameVersion": "1.10.20",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Warlords",
+    "gameVersion": "2.11",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "地下城与勇士",
+    "gameVersion": "1.2.2",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Death Rally",
+    "gameVersion": "4.0.2",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "DoDonPachi Resurrection",
+    "gameVersion": "1.1.7",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Driver",
+    "gameVersion": "1.1.1",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Dungeon Hunter 2",
+    "gameVersion": "1.0.0",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Espgaluda II",
+    "gameVersion": "1.1.8",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Fieldrunners",
+    "gameVersion": "1.8.180368",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Fieldrunners 2",
+    "gameVersion": "1.9.180445",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Texas Hold’em",
+    "gameVersion": "1.1",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "百鬼大戦絵巻 / Hyakki Taisen Emaki",
+    "gameVersion": "1.5.10",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Ichimen Bancho",
+    "gameVersion": "1.0.0",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Inotia 2",
+    "gameVersion": "1.1.7",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Inotia 3 / 艾诺迪亚 3",
+    "gameVersion": "1.4.6",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Sacred Odyssey",
+    "gameVersion": "1.0.0",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Monster Hunter Portable 2nd G",
+    "gameVersion": "1.00.10",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Monster Hunter Portable 2nd G",
+    "gameVersion": "1.00.02",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Modern Combat 4",
+    "gameVersion": "1.2.1",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Real Racing 2",
+    "gameVersion": "1.13.03",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Real Racing 3",
+    "gameVersion": "4.0.5",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "战神之怒",
+    "gameVersion": "7301.784",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "9mm",
+    "gameVersion": "1.0.3",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Bioshock",
+    "gameVersion": "1.3.5",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "DoDonPachi Dai-Ou-Jou",
+    "gameVersion": "1.0.8",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Dead Rising Mobile",
+    "gameVersion": "2.20.01",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "deathsmiles",
+    "gameVersion": "1.0.19",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Inotia 1",
+    "gameVersion": "1.0.6",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "KOF-i 2012",
+    "gameVersion": "1.0.1",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "mushi2AC",
+    "gameVersion": "1.0.7",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "mushi2AC",
+    "gameVersion": "1.0.4",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "NFS Shift 2",
+    "gameVersion": "1.2.93",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "N.O.V.A. 3",
+    "gameVersion": "1.0.5",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "DNF地下城与勇士",
+    "gameVersion": "1.0.1",
+    "emulatorVersion": "unknown",
+    "platform": "Not tested",
+    "status": "unverified",
+    "scope": "phone",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "手机中游戏文件的元数据；仅证明存在此版本，不代表兼容性已验证。",
+      "en": "Metadata from a game on the phone; its presence does not establish compatibility."
+    },
+    "source": "",
+    "sourceLabel": "Device file metadata"
+  },
+  {
+    "game": "Super Monkey Ball",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Super Monkey Ball Lite",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Crash Bandicoot Nitro Kart 3D",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Mystery Mania",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Fastlane Street Racing",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Wolfenstein 3D",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Spore Origins",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "KataDama (I Love Katamari)",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Wolfenstein RPG",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Doom II RPG",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Tony Hawk’s Pro Skater 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Head2Head",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Jackpot Casino",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "MotoRacing GP",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Warrior Nation Blade",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Resident Evil 4",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Earthworm Jim",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "TV Show King",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "CSI: Miami",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "MLB World Series 2009",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Wave Blazer",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Command & Conquer: Red Alert",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Defender Chronicles",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Tom Clancy’s Splinter Cell: Conviction",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Iron Man",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Prince of Persia: Warrior Within",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Shrek 4 / Forever After",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Asphalt 4 Elite Racing",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Asphalt 5",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Skater Nation",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Metal Gear Solid Touch",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Dark Nebula",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Crash Bandicoot Nitro Kart 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "FIFA 10",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "FIFA 2010 World Cup South Africa",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Real Racing",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Real Racing 3",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Cro-Mag Rally",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Nanosaur 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Bugdom 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Rayman 2",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Casper",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Arvale",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Brothers In Arms: Hour Of Heroes",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Hero of Sparta II",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Unity’s 3D World demo",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Zombieville",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Ace Combat Xi",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Tiki Towers",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Resident Evil Degeneration",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "COD Zombies",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Pandemonium",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Samurai: Way of the Warrior",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "NEX",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Galaxy on Fire",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Palm Heroes",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Silent Hill: The Escape",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Dead Space",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "NFS Hot Pursuit",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Dead Rising Mobile",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Grand Theft Auto: Vice City",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Monster Hunter Portable 2nd G",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Monster Hunter Freedom Unite",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "BioShock",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "DNF Swordman",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
+      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
+    "sourceLabel": "PomeHLE default options"
+  },
+  {
+    "game": "Assassin’s Creed II: Discovery",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Geometry Dash",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Minion Jump",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Kingdom Prince Pro",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "怒首领蜂 一面番长 / Ichimen Bancho",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Assassin’s Creed",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Critter Crunch",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Mirror’s Edge",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "SimCity",
+    "gameVersion": "unknown",
+    "emulatorVersion": "unknown",
+    "platform": "Not specified",
+    "status": "unverified",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "项目历史适配图（2026-11-29）提及；当前版本和完整流程尚未验证。",
+      "en": "Mentioned in the historical project compatibility graphic (2026-11-29); current versions and complete gameplay are unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/res/compatibility-2026-11-29.jpg",
+    "sourceLabel": "Historical compatibility graphic"
+  },
+  {
+    "game": "Command & Conquer: Red Alert for iPad",
+    "gameVersion": "1.8.20",
+    "emulatorVersion": "Podroid 1.3.1",
+    "platform": "Not specified",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "发行说明记载画面与触控修复，涉及第一关；未声明全程完成。",
+      "en": "Release notes describe visual and touch fixes including the first mission; full completion is not claimed."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v1.3.1",
+    "sourceLabel": "Release notes"
+  },
+  {
+    "game": "Grand Theft Auto: Vice City",
+    "gameVersion": "1.4",
+    "emulatorVersion": "UFtouchHLE 0.3.20",
+    "platform": "Samsung Galaxy S10e / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "发行说明记载原生手柄测试；不代表全流程已验证。",
+      "en": "Native controller path tested according to release notes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v0.3.20",
+    "sourceLabel": "Release notes"
+  },
+  {
+    "game": "Monster Hunter Portable 2nd G",
+    "gameVersion": "1.00.02",
+    "emulatorVersion": "UFtouchHLE 0.3.20",
+    "platform": "Samsung Galaxy S10e / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "发行说明记载原生手柄测试；不代表全流程已验证。",
+      "en": "Native controller path tested according to release notes; full gameplay is not verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v0.3.20",
+    "sourceLabel": "Release notes"
   }
 ]

@@ -26,4 +26,8 @@ The values may also be overridden locally with `SITE_URL` and `BASE_PATH`. Keep 
 
 ## Verification
 
-Production build and local browser preview tested on 2026-12-11: Chinese and English pages, download target, search and status filtering, icon loading under the project base path, and 390px mobile viewport (no horizontal overflow). The sole source-backed report is intentionally limited to the main menu; game version and test platform were not specified by its source.
+Production build and local browser preview tested on 2026-12-11: Chinese and English pages, download target, search and status filtering, icon loading under the project base path, and 390px mobile viewport (no horizontal overflow). Compatibility entries distinguish PomeHLE tests, device file metadata and upstream touchHLE reports.
+
+## Compatibility data
+
+`src/data/compatibility.json` contains separate project reports, project presets, and phone-file metadata. A preset or file on a device is not proof of compatibility. `public/touchhle.json` is a snapshot of the [touchHLE app compatibility database](https://appdb.touchhle.org/), retrieved 2026-12-11, including its version lists and reports. Database content is copyright its respective report authors and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); each displayed report links to its original source and identifies its author. touchHLE ratings apply only to the reported touchHLE setup, not to PomeHLE. The catalogue includes non-game applications. Refresh the snapshot before relying on it for current results.
