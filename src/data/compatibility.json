@@ -1,18 +1,273 @@
 [
   {
-    "game": "Inotia 2",
-    "gameVersion": "unknown",
-    "emulatorVersion": "1.4.0",
-    "platform": "Not specified",
-    "status": "menu",
-    "note": {
-      "zh": "发行说明确认标题画面及主菜单可用；后续流程未说明。",
-      "en": "Release notes confirm the title screen and main menu work; later gameplay is not specified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v1.4.0",
-    "sourceLabel": "PomeHLE v1.4.0 release notes",
+    "game": "BioShock",
+    "gameVersion": "1.3.5",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
     "scope": "pome",
-    "engine": "PomeHLE"
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机确认片头视频/字幕、主菜单及 New Game 进入加载；完整流程未验证。",
+      "en": "Intro video/subtitles, main menu and New Game loading verified on Huawei; the full game remains unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "NFS Shift 2",
+    "gameVersion": "1.2.93",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机完成启动、进入比赛、跑完回到主菜单；加速音效修复经用户听感确认。",
+      "en": "Startup, race gameplay and return to the main menu verified on Huawei; the acceleration-audio fix was confirmed by user listening."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Dead Rising Mobile",
+    "gameVersion": "2.20.01",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机片头视频、教程 3D 场景与首段 gameplay 画面正常；完整流程未验证。",
+      "en": "Intro video, tutorial 3D scene and early gameplay verified on Huawei; the full game remains unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Warlords",
+    "gameVersion": "2.11",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机确认标题、主菜单、新游戏选剧本及存读档；187 年 8 月成就归档修复经同 ABI 客机验证，原档真机待复测。",
+      "en": "Title, main menu, New Game scenario selection and save/load verified on Huawei; the August 187 achievement-archive fix passed a same-ABI guest test and awaits the original on-device save."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Death Rally",
+    "gameVersion": "4.0.2",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机完成比赛、进入车库/改装并显示结算；片头为引擎内漫画（无预渲染视频），长期稳定性未验证。",
+      "en": "Race completion, garage/tuning and rewards verified on Huawei; the intro is an in-engine comic (no prerendered video). Long-term stability is unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Texas Hold’em",
+    "gameVersion": "1.1",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android; macOS",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "标题、设置与牌局可运行；Game Music 的 AAC 队列持续回收/解码修复已由日志验证，最终听感待确认。",
+      "en": "Title, settings and play are functional; the Game Music AAC queue recycling/decoding fix is log-verified, with final listening confirmation pending."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Fieldrunners",
+    "gameVersion": "1.8.180368",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android; macOS",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机主菜单；同包 ARMv7 与 macOS 实验 ARM64 已严格验证进图、落塔、开火及非法落点拒绝。",
+      "en": "Main menu verified on Huawei; the same ARMv7 build and the macOS experimental ARM64 path passed strict map, tower placement, firing and invalid-placement checks."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Fieldrunners 2",
+    "gameVersion": "1.9.180445",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "修复 iOS 11.2 联网/SDK 启动链后，华为 20 秒 60 FPS 稳定绘制、无 panic；完整游玩未验证。",
+      "en": "After fixing the iOS 11.2 networking/SDK startup chain, Huawei rendered at 60 FPS for 20 seconds without panic; full gameplay remains unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "百鬼大战绘卷 / Hyakki Taisen Emaki",
+    "gameVersion": "1.5.10",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "用户确认标题、剧情、命名、选卡组、存档及后续游玩正常；蓝屏与崩溃已修复。",
+      "en": "User confirmed title, story, name entry, starter-deck save and subsequent play work; blue-screen and crash fixes verified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Monster Hunter Portable 2nd G",
+    "gameVersion": "1.00.09 / 1.00.02",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "长期重点适配：Retina、角色命名、存档、原生手柄、扩展视野、音乐循环及繁体字形/公会卡片修复；不同版本与语言包表现可能不同。",
+      "en": "Long-running adaptation: Retina, name entry, saves, native controller, extended view, music looping and Traditional Chinese text/card fixes; behavior may differ by version and language pack."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "植物大战僵尸",
+    "gameVersion": "1.9.13 (build 5027.0.0)",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "修复 UTF-32 字符串编码后越过角色命名崩溃，到达冒险模式菜单；关卡未验证。",
+      "en": "After fixing UTF-32 string encoding, the name-entry crash is cleared and the Adventure menu is reachable; levels remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "工艺战舰",
+    "gameVersion": "2.7.0",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "已确认进入主菜单与单人地图；布局/按钮入口修复后待复测，Core Data 持久化仍受限。",
+      "en": "Main menu and single-player map access confirmed; layout and button-entry fixes await retest, and Core Data persistence remains limited."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "Warship",
+    "gameVersion": "2.1.27.2",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "修复 Core Data 分组查询后进入地图；右侧白块、船只与战斗未验证，持久化仍为桩。",
+      "en": "Map reached after fixing Core Data grouped queries; the right-side white block, ships and combat remain unverified, and persistence is still a stub."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "KOF-i 2012",
+    "gameVersion": "1.0.1",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机画廊列表与 5 段画廊影片播放正常；原画缩放查看器与结局 CG 由同 ABI 客机探针覆盖，真机解锁内容与通关未验证。",
+      "en": "Gallery list and five gallery movies play on Huawei; the illustration zoom viewer and ending CG are covered by same-ABI guest probes, while unlocked content and story completion remain unverified on device."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "FIFA 14",
+    "gameVersion": "1.3.1",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android; macOS",
+    "status": "partial",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "修复无 mixer 的 AUGraph 音频图并改进 AudioUnit 缓冲处理后到达比赛画面；完整赛事与长期稳定性未验证。",
+      "en": "Match screen reached after fixing mixer-less AUGraph audio graphs and AudioUnit buffering; full matches and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/tree/trunk/dev-docs/logs/fifa14-audio",
+    "sourceLabel": "PomeHLE FIFA 14 audio test logs"
+  },
+  {
+    "game": "Inotia 2",
+    "gameVersion": "1.1.7",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "华为实机确认角色命名输入、退格与确认进入游戏；后续流程及长期稳定性未验证。",
+      "en": "Character-name input, backspace and confirming into the game verified on Huawei; later gameplay and long-term stability remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "DNF地下城与勇士",
+    "gameVersion": "1.0.1",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "menu",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "PunchBox 版横屏根视图布局修复后正常显示标题与触摸提示；关卡与触控映射未验证。",
+      "en": "PunchBox release: landscape root-view layout fixed and title/touch prompt render correctly; levels and touch mapping remain unverified."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
+    "game": "DNF Swordman",
+    "gameVersion": "1.2.2",
+    "emulatorVersion": "v1.6.0",
+    "platform": "Huawei SUP-AL90a / Android",
+    "status": "menu",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "Nexon 版修复 RGBX 纹理绘制后，存档页背景、角色预览与按钮底图恢复；未进入实际关卡。",
+      "en": "Nexon release: RGBX texture drawing fixed, restoring the save-page background, character previews and button artwork; actual levels were not entered."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
   },
   {
     "game": "Command & Conquer: Red Alert",
@@ -165,111 +420,6 @@
     "sourceLabel": "PomeHLE game compatibility test log"
   },
   {
-    "game": "Warlords",
-    "gameVersion": "2.11",
-    "emulatorVersion": "unknown",
-    "platform": "macOS",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
-      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "Death Rally",
-    "gameVersion": "4.0.2",
-    "emulatorVersion": "unknown",
-    "platform": "macOS",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
-      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "Texas Hold’em",
-    "gameVersion": "1.1",
-    "emulatorVersion": "unknown",
-    "platform": "macOS",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
-      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "Fieldrunners",
-    "gameVersion": "1.8.180368",
-    "emulatorVersion": "unknown",
-    "platform": "macOS",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
-      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "Fieldrunners 2",
-    "gameVersion": "1.9.180445",
-    "emulatorVersion": "unknown",
-    "platform": "macOS",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
-      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "百鬼大战绘卷 / Hyakki Taisen Emaki",
-    "gameVersion": "1.5.10",
-    "emulatorVersion": "unknown",
-    "platform": "macOS",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目记录包含短时启动或渲染测试；完整游玩和 Android 真机状态未验证。",
-      "en": "Project log records a short startup or rendering test; full gameplay and Android device status are unverified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "Monster Hunter Portable 2nd G",
-    "gameVersion": "unknown",
-    "emulatorVersion": "unknown",
-    "platform": "Not specified",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
-      "en": "The project README mentions targeted fixes; full gameplay is not verified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
     "game": "Grand Theft Auto: Vice City",
     "gameVersion": "unknown",
     "emulatorVersion": "unknown",
@@ -301,21 +451,6 @@
   },
   {
     "game": "Resident Evil Mercenaries VS.",
-    "gameVersion": "unknown",
-    "emulatorVersion": "unknown",
-    "platform": "Not specified",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目 README 提及专门兼容修复；不代表全程已验证。",
-      "en": "The project README mentions targeted fixes; full gameplay is not verified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE#兼容范围",
-    "sourceLabel": "PomeHLE game compatibility test log"
-  },
-  {
-    "game": "Dead Rising Mobile",
     "gameVersion": "unknown",
     "emulatorVersion": "unknown",
     "platform": "Not specified",
@@ -1770,21 +1905,6 @@
     "sourceLabel": "PomeHLE default options"
   },
   {
-    "game": "Dead Rising Mobile",
-    "gameVersion": "unknown",
-    "emulatorVersion": "unknown",
-    "platform": "Not specified",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
-      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
-    "sourceLabel": "PomeHLE default options"
-  },
-  {
     "game": "Grand Theft Auto: Vice City",
     "gameVersion": "unknown",
     "emulatorVersion": "unknown",
@@ -1800,52 +1920,7 @@
     "sourceLabel": "PomeHLE default options"
   },
   {
-    "game": "Monster Hunter Portable 2nd G",
-    "gameVersion": "unknown",
-    "emulatorVersion": "unknown",
-    "platform": "Not specified",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
-      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
-    "sourceLabel": "PomeHLE default options"
-  },
-  {
     "game": "Monster Hunter Freedom Unite",
-    "gameVersion": "unknown",
-    "emulatorVersion": "unknown",
-    "platform": "Not specified",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
-      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
-    "sourceLabel": "PomeHLE default options"
-  },
-  {
-    "game": "BioShock",
-    "gameVersion": "unknown",
-    "emulatorVersion": "unknown",
-    "platform": "Not specified",
-    "status": "unverified",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "项目默认配置中提及此游戏；预设不代表兼容性已验证。",
-      "en": "Named in the project’s default configuration; a preset does not establish compatibility."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/PomeHLE_default_options.txt",
-    "sourceLabel": "PomeHLE default options"
-  },
-  {
-    "game": "DNF Swordman",
     "gameVersion": "unknown",
     "emulatorVersion": "unknown",
     "platform": "Not specified",
@@ -2012,21 +2087,6 @@
   {
     "game": "Grand Theft Auto: Vice City",
     "gameVersion": "1.4",
-    "emulatorVersion": "UFtouchHLE 0.3.20",
-    "platform": "Samsung Galaxy S10e / Android",
-    "status": "partial",
-    "scope": "pome",
-    "engine": "PomeHLE",
-    "note": {
-      "zh": "发行说明记载原生手柄测试；不代表全流程已验证。",
-      "en": "Native controller path tested according to release notes; full gameplay is not verified."
-    },
-    "source": "https://github.com/shawnw67/PomeHLE/releases/tag/v0.3.20",
-    "sourceLabel": "Release notes"
-  },
-  {
-    "game": "Monster Hunter Portable 2nd G",
-    "gameVersion": "1.00.02",
     "emulatorVersion": "UFtouchHLE 0.3.20",
     "platform": "Samsung Galaxy S10e / Android",
     "status": "partial",
