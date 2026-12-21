@@ -1,5 +1,20 @@
 [
   {
+    "game": "Silent Ops",
+    "gameVersion": "1.0.0",
+    "emulatorVersion": "v1.6.0 + fixes",
+    "platform": "Huawei SUP-AL90a / Android; macOS",
+    "status": "playable",
+    "scope": "pome",
+    "engine": "PomeHLE",
+    "note": {
+      "zh": "修复 MPMoviePlayerViewController 自动播放回归后，华为实机确认开场视频、主菜单、进入关卡、声音及存档均正常；长期稳定性待观察。",
+      "en": "After fixing the MPMoviePlayerViewController autoplay regression, intro video, main menu, level gameplay, audio and saves were verified on Huawei; long-term stability remains to be observed."
+    },
+    "source": "https://github.com/shawnw67/PomeHLE/blob/trunk/dev-docs/game-compatibility.md",
+    "sourceLabel": "PomeHLE game compatibility test log"
+  },
+  {
     "game": "BioShock",
     "gameVersion": "1.3.5",
     "emulatorVersion": "v1.6.0",
